@@ -1,0 +1,15 @@
+# This app may generate local Flutter and Dart build artifacts.
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+/build/
+.flutter-plugins
+.flutter-plugins-dependencies
+/ios/Flutter/.last_build_id
+/android/local.properties
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
